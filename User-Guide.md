@@ -8,11 +8,15 @@
 4. Search "Table" and select ![AnomalyAcesTable](https://user-images.githubusercontent.com/10563997/172069570-c160288d-0a98-407a-ac16-9cae938b6e9c.png) Table
 
 # Configure Plugin
-Below explains how to configure 
+Below explains how to configure the table
+* [TableManager](#tablemanager)
+* [TableConstants](#tableconstants)
 * [Columns](#configure-columns)
 * [Data](#configure-data)
 * [Theme](#configure-theme)
 
+## TableManager
+## TableConstants
 ## Configure Columns
 * [Column Definitions](#column-def)
 ### Column Def
@@ -29,8 +33,21 @@ Below explains how to configure
 	"columnType": TableConstants.ColumnType.BUTTON,
 	"columnImage": "res://addons/Anomaly Aces Table/icon.png"		
       },
+  "foobar":{
+	"columnId": "foobar",
+	"columnName": "FooBar",
+	"columnType": TableConstants.ColumnType.TEXTURE_RECT,
+	"columnImage": "res://addons/Anomaly Aces Table/icon.png"	
+      },
 }
 ```
+* **columnId** - id for the column. It will be the name of the cell node and it will determine the corresponding key in your data object
+* **columnName** - name for the column. This will be the string displayed as your column header
+* **columnType** - Type of column to display. These are contained in the TableConstants.ColumnType enum (i.e. TableConstants.ColumnType.LABEL). The supported values are
+  * LABEL
+  * BUTTON
+  * TEXTURE_RECT
+
 ## Configure Data
 ## Configure Theme
  
