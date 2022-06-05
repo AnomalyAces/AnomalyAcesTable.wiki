@@ -12,21 +12,13 @@ Below explains how to confiure
 * [Columns](#configure-columns)
 * Data
 * Theme
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 ## Configure Columns
  
