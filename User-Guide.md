@@ -47,7 +47,7 @@ Below explains how to configure the table
   * BUTTON
   * TEXTURE_RECT
 * **columnFunc** - [Funcref](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-funcref) to be executed when the button is pressed. Only required for columns denoted with the type TableConstants.ColumnType.BUTTON
-* **columnImage** - Optional Icon image for a TableConstants.ColumnType.BUTTON. If you only want the icon and no text, make the data for that column empty
+* **columnImage** - Optional Icon image for a TableConstants.ColumnType.BUTTON. Every row will have a button with this icon associated with it. If you only want the icon and no text, make the data for that column empty
 
 ## Configure Data
 ## Configure Theme
