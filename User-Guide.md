@@ -9,5 +9,9 @@
 
 # Configure Plugin
 Below explains how to confiure 
+* [Columns](#configure-columns)
+* Data
+* Theme
+
 ## Configure Columns
  
