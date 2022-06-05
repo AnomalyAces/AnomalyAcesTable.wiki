@@ -1,1 +1,1 @@
-Welcome to the AnomalyAcesTable wiki!
+![](https://media.giphy.com/media/DSnwsEacFkj54GviNr/giphy.gif)
