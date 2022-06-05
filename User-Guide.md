@@ -36,8 +36,7 @@ Below explains how to configure the table
   "foobar":{
 	"columnId": "foobar",
 	"columnName": "FooBar",
-	"columnType": TableConstants.ColumnType.TEXTURE_RECT,
-	"columnImage": "res://addons/Anomaly Aces Table/icon.png"	
+	"columnType": TableConstants.ColumnType.TEXTURE_RECT,	
       },
 }
 ```
@@ -47,6 +46,8 @@ Below explains how to configure the table
   * LABEL
   * BUTTON
   * TEXTURE_RECT
+* **columnFunc** - [Funcref](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-funcref) to be executed when the button is pressed. Only required for columns denoted with the type TableConstants.ColumnType.BUTTON
+* **columnImage** - Optional Icon image for a TableConstants.ColumnType.BUTTON. If you only want the icon and no text, make the data for that column empty
 
 ## Configure Data
 ## Configure Theme
