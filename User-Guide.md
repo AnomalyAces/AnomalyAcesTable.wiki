@@ -10,17 +10,10 @@
 # Configure Plugin
 Below explains how to confiure 
 * [Columns](#configure-columns)
-* Data
-* Theme
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-
+* [Data](#configure-data)
+* [Theme](#configure-theme)
 
 ## Configure Columns
+## Configure Data
+## Configure Theme
  
