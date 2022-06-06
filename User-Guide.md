@@ -18,7 +18,7 @@ Below explains how to configure the table
 ## TableManager
 ## TableConstants
 ## Configure Columns
-* [Column Definitions](#column-def)
+Below is an example of a column definition
 ### Column Def
 ```json
 {
