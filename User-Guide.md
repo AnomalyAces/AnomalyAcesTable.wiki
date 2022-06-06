@@ -7,8 +7,6 @@
 3. In your scene tree select a place you would like the table to appear and click the "Add Child Node" button
 4. Search "Table" and select ![AnomalyAcesTable](https://user-images.githubusercontent.com/10563997/172069570-c160288d-0a98-407a-ac16-9cae938b6e9c.png) Table
 
-#
-
 # Configure Plugin
 Below explains how to configure the table
 * [TableManager](#tablemanager)
@@ -26,6 +24,8 @@ The TableManager is how you will create your table in your projects. It consists
   * Inputs TablePlugin Node, Table Config
 * setTableData
   * Inputs tableObject, [data](#data-example)
+### TableManager Example
+Below is an example
 ## TableConstants
 ## Configure Columns
 Below is an example of a column definition
