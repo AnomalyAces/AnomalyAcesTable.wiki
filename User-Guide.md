@@ -19,7 +19,7 @@ Below explains how to configure the table
 ## Table Manager
 The TableManager is how you will create your table in your projects. It consists of the following two methods:
 * createTableConfig
-  * Inputs [column def](#column-def), [data](#data-example), [Column Node Def](#configure-column-node-defs)
+  * Inputs [column def](#column-def), [Column Node Def](#configure-column-node-defs) (optional)
 * createTable
   * Inputs TablePlugin Node, Table Config
 * setTableData
@@ -137,7 +137,7 @@ Below is an example of the data that the table expects. It will be an array of d
 ]
 ```
 ## Configure Column Node Defs
-The supported Godot nodes are [Label](https://docs.godotengine.org/en/stable/classes/class_label.html?highlight=Label), [Button](https://docs.godotengine.org/en/stable/classes/class_button.html?highlight=Button), [TextureRect](https://docs.godotengine.org/en/stable/classes/class_texturerect.html?highlight=TextureRect). See the example for which keys can be used. The values are actual nodes and these will be used in the table instead of the defaults
+The supported Godot nodes are [Label](https://docs.godotengine.org/en/stable/classes/class_label.html?highlight=Label), [Button](https://docs.godotengine.org/en/stable/classes/class_button.html?highlight=Button), [TextureRect](https://docs.godotengine.org/en/stable/classes/class_texturerect.html?highlight=TextureRect). See the example for which keys can be used. The values are actual nodes and these will be used in the table instead of the defaults in the conf
 ```json
 {
   "label": Label,
