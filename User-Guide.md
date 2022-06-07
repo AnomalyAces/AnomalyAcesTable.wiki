@@ -45,7 +45,7 @@ func _ready():
 			"columnId": "foo",
 			"columnName": "Foo",
 			"columnType": TableConstants.ColumnType.LABEL,
-                        "columnAlign": tablePlugin.table_column_alignment
+                        "columnAlign": TableConstants.Align.CENTER
 		},
 		"bar":{
 			"columnId": "bar",
@@ -53,14 +53,14 @@ func _ready():
 			"columnType": TableConstants.ColumnType.BUTTON,
 			"columnImage": "res://icon.png",
 			"columnFunc": funcref(self, "button_pressed"),
-                        "columnAlign": tablePlugin.table_column_alignment
+                        "columnAlign": TableConstants.Align.CENTER
 			
 		},
 		"foobar":{
 			"columnId": "foobar",
 			"columnName": "FooBar",
 			"columnType": TableConstants.ColumnType.TEXTURE_RECT,
-                        "columnAlign": tablePlugin.table_column_alignment
+                        "columnAlign": TableConstants.Align.CENTER
 			
 		},
 	}	
@@ -111,13 +111,13 @@ Below is an example of a column definition
 	"columnType": TableConstants.ColumnType.BUTTON,
 	"columnImage": "res://addons/Anomaly Aces Table/icon.png",
 	"columnFunc": funcref(self, "button_pressed"),
-        "columnAlign": TableConstants.Align.CENTER	
+        "columnAlign": TableConstants.Align.CENTER
       },
   "foobar":{
 	"columnId": "foobar",
 	"columnName": "FooBar",
 	"columnType": TableConstants.ColumnType.TEXTURE_RECT,
-        "columnAlign": TableConstants.Align.CENTER	
+        "columnAlign": TableConstants.Align.CENTER
       },
 }
 ```
