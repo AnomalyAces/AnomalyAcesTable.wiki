@@ -2,7 +2,7 @@
 
 
 # Add Table Plugin To Project
-1. Grab the AnomalyAcesTable addon folder and add it to projects addons folder
+1. Grab the AnomalyAcesTable addon folder (addons/AnomalyAcesTable) and add it to projects addons folder
 2. Enable the "Anomaly Aces Table" plugin from Project -> Project Settings -> Plugins
 3. In your scene tree select a place you would like the table to appear and click the "Add Child Node" button
 4. Search "Table" and select ![AnomalyAcesTable](https://user-images.githubusercontent.com/10563997/172069570-c160288d-0a98-407a-ac16-9cae938b6e9c.png) Table
