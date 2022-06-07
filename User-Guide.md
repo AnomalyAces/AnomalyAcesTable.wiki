@@ -44,20 +44,23 @@ func _ready():
 		"foo":{
 			"columnId": "foo",
 			"columnName": "Foo",
-			"columnType": TableConstants.ColumnType.LABEL
+			"columnType": TableConstants.ColumnType.LABEL,
+                        "columnAlign": tablePlugin.table_column_alignment
 		},
 		"bar":{
 			"columnId": "bar",
 			"columnName": "Bar",
 			"columnType": TableConstants.ColumnType.BUTTON,
 			"columnImage": "res://icon.png",
-			"columnFunc": funcref(self, "button_pressed")
+			"columnFunc": funcref(self, "button_pressed"),
+                        "columnAlign": tablePlugin.table_column_alignment
 			
 		},
 		"foobar":{
 			"columnId": "foobar",
 			"columnName": "FooBar",
-			"columnType": TableConstants.ColumnType.TEXTURE_RECT
+			"columnType": TableConstants.ColumnType.TEXTURE_RECT,
+                        "columnAlign": tablePlugin.table_column_alignment
 			
 		},
 	}	
@@ -99,19 +102,22 @@ Below is an example of a column definition
   "foo":{
 	"columnId": "foo",
 	"columnName": "Foo",
-	"columnType": TableConstants.ColumnType.LABEL
+	"columnType": TableConstants.ColumnType.LABEL,
+        "columnAlign": TableConstants.Align.CENTER
 	},
   "bar":{
 	"columnId": "bar",
 	"columnName": "Bar",
 	"columnType": TableConstants.ColumnType.BUTTON,
 	"columnImage": "res://addons/Anomaly Aces Table/icon.png",
-	"columnFunc": funcref(self, "button_pressed")	
+	"columnFunc": funcref(self, "button_pressed"),
+        "columnAlign": TableConstants.Align.CENTER	
       },
   "foobar":{
 	"columnId": "foobar",
 	"columnName": "FooBar",
-	"columnType": TableConstants.ColumnType.TEXTURE_RECT,	
+	"columnType": TableConstants.ColumnType.TEXTURE_RECT,
+        "columnAlign": TableConstants.Align.CENTER	
       },
 }
 ```
@@ -121,6 +127,10 @@ Below is an example of a column definition
   * LABEL
   * BUTTON
   * TEXTURE_RECT
+* **columnAlign** - Controls the alignment of the column. These are contained in the TableConstants.Align enum (i.e. TableConstants.Align.CENTER). The supported values are
+  * LEFT
+  * CENTER
+  * RIGHT
 * **columnFunc** - [Funcref](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-funcref) to be executed when the button is pressed. Only required for columns denoted with the type TableConstants.ColumnType.BUTTON
 * **columnImage** - Optional Icon image for a TableConstants.ColumnType.BUTTON. Every row will have a button with this icon associated with it. If you only want the icon and no text, make the data for that column an empty string
 
