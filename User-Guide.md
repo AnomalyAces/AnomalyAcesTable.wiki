@@ -6,6 +6,8 @@
 2. Enable the "Anomaly Aces Table" plugin from Project -> Project Settings -> Plugins
 3. In your scene tree select a place you would like the table to appear and click the "Add Child Node" button
 4. Search "Table" and select ![AnomalyAcesTable](https://user-images.githubusercontent.com/10563997/172069570-c160288d-0a98-407a-ac16-9cae938b6e9c.png) Table
+    1. Note: nodes marked with ![NoIcon](https://user-images.githubusercontent.com/10563997/187093581-dad084b7-8776-44f9-8acc-7ec81156b9a6.svg) should not be imported into your scene tree. These are helper classes that I cannot hide from the Create New Node Dialog in the current version of Godot. If this changes I will hide them instead
+
 
 # Configure Plugin
 Below explains how to configure the table
